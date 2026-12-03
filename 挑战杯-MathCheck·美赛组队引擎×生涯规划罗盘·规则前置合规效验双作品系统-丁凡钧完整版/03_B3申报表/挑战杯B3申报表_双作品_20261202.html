@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>挑战杯 B3 申报表 · MathCheck × 生涯规划罗盘</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { min-height: 100%; }
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; color: #1f2d3d; line-height: 1.8; max-width: 820px; margin: 0 auto; padding: 40px 24px; background: linear-gradient(160deg, #f8fafc 0%, #ffffff 45%, #cfe0f5 100%); min-height: 100vh; }
+.title { position: relative; overflow: hidden; padding: 44px 40px; text-align: center; background: linear-gradient(135deg, #1e3a5f 0%, #3b82f6 50%, #4f8ef7 100%); color: #fff; border-radius: 16px; margin-bottom: 24px; }
+.title::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 70% 55% at 18% 82%, rgba(255,255,255,0.12) 0%, transparent 60%); pointer-events: none; }
+.title > * { position: relative; z-index: 1; }
+.title h1 { font-size: 24px; font-weight: 800; margin: 0 0 12px; color: #fff; }
+.title .accent-line { width: 48px; height: 3px; background: rgba(255,255,255,0.85); margin: 0 auto 16px; border-radius: 2px; }
+.title p { font-size: 14px; color: rgba(255,255,255,0.85); margin: 0; }
+h2 { font-size: 18px; color: #0f1e33; margin: 24px 0 10px; padding-bottom: 6px; border-bottom: 2px solid #c9d6f3; font-weight: 600; }
+p { font-size: 14px; color: #1f2d3d; line-height: 1.9; margin: 0 0 10px; }
+.field { background: #fff; border-radius: 12px; padding: 16px 20px; margin: 0 0 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+.field .label { font-size: 13px; color: #5b6b80; font-weight: 700; margin-bottom: 6px; }
+.field .value { font-size: 14px; color: #1f2d3d; line-height: 1.9; }
+.field .value strong { color: #2563eb; }
+.callout { margin: 0 0 12px; padding: 14px 20px; background: #e8f0fe; border-left: 4px solid #3b82f6; border-radius: 8px; }
+.callout p { font-size: 13px; color: #1f2d3d; margin: 0; }
+.end_page { margin-top: 20px; padding: 36px 24px; text-align: center; background: linear-gradient(135deg, #c9d6f3 0%, #e8f0fe 100%); border-radius: 16px; }
+.end_page h1 { font-size: 20px; color: #0f1e33; margin: 0 0 10px; font-weight: 800; }
+.end_page p { font-size: 13px; color: #5b6b80; }
+@media print { body { padding: 0; background: #f4f7fb; } .field { box-shadow: none; border: 1px solid #dbe4ef; } }
+</style>
+</head>
+<body class="mode-doc" data-palette="ink-blue">
+
+<section class="title">
+  <h1>挑战杯 B3 申报表</h1>
+  <div class="accent-line"></div>
+  <p>MathCheck × 生涯规划罗盘 · 双作品 · 科技发明制作 B 类 · B1 计算机 · 2026 年 12 月</p>
+</section>
+
+<div class="callout"><p><strong>说明：</strong>以下按 B3 申报书表格栏目逐项填写，可直接复制进申报书。</p></div>
+
+<div class="field"><div class="label">作品全称</div><div class="value">MathCheck · 美赛组队引擎 × 生涯规划罗盘 · 规则前置合规校验双作品系统</div></div>
+
+<div class="field"><div class="label">作品分类</div><div class="value"><strong>信息技术 — B1：计算机</strong></div></div>
+
+<div class="field"><div class="label">作品设计、发明的目的和基本思路</div><div class="value">
+<p><strong>目的：</strong>① 国际数模赛事国赛须学校集体报名（个人队伍无法通过总辅助报名）、美赛个人队伍可直接报名——同一数学协会覆盖国内外但报名通道结构性不同，学生缺乏一站式校验工具；② 高考升学路径关键信息考后才被知晓，学生缺乏系统性路径预警；③ 升学路径仅能一人填报（不能组队），数模赛事须多人组队——两种使用模式需不同交互设计。</p>
+<p><strong>基本思路：</strong>构建纯本地零依赖单文件 HTML 工具矩阵，含两个作品共享同一「规则前置·合规校验」基座。① <strong>MathCheck（美赛组队引擎）</strong>——多人组队（3 人队协作+advisor 管理），双赛道（国赛学校集体报名锁定说明/美赛个人可报零打扰），赛历自动翻新。② <strong>生涯规划罗盘（单人升学规划）</strong>——仅一人填报不能组队，九路径升学规划（含海军/空军/民航招飞三子路径），年级互证、分数省份报志愿、视力手术窗口（OK镜/近视手术 4 档差异化校验）、留学汇率（多 API 抓取链+成功±10%/失败±25%）、就业方向多选（含外企）、考生身份三选、政治面貌按年龄限定、推荐信（中英文模板）、裸眼视力、姓名/英文名。</p>
+</div></div>
+
+<div class="field"><div class="label">创新点</div><div class="value">
+<p>① 赛历自动翻新引擎；② 年级与出生日期互证防错（跳级/留级提醒）；③ 双赛道体系（国赛学校集体报名/美赛个人可报）；④ 视力手术时间窗口预警（OK镜/近视手术 4 档差异化校验——军校/警校/民航/空军要求不同）；⑤ 分数省份报志愿匹配；⑥ 多人组队 vs 单人填报双模式；⑦ 考生身份三选（大陆生/港澳台生/海外华人）；⑧ 大学打算精细化——保研分目标高校与科研院所（性格适配度不同），就业分普通与科研制/项目制；⑨ 留学汇率可选环节——非留学且非中外合作可跳过汇率；自动定时抓取中国外汇中心中间价（www.chinamoney.com.cn/chinese/bkccpr/，每60秒刷新，抓取时间精确到秒）+周末/节假日休市提示含下一个开市日+「立即抓取」手动按钮兜底+购汇/结汇方向选择+即期汇率/银行买入价/银行卖出价合并输入+偏离中间价超10%二次确认+5年趋势参考+5年均值参考价；⑩ 实时北京时间精确到秒+今日日期+星期+今日年龄天数+高考年龄天数+高考倒计时彩蛋；⑪ 尾部超级高中生三种类型+劳动法风险提示+「你确定吗」风险提示；⑫ 政治面貌按年龄限定（14岁以下仅群众/14+可入团/18+可入党/19+可预备党员/20+可正式党员/28+退团）+入党年龄倒计时+团龄满一年提示；⑬ 常见竞赛标签（挑战杯/互联网+双创赛/数学建模/Kaggle/留学类）；⑭ 适用范围限制（中国境内读完初中+高中，连续升学）；⑮ 推荐信（中英文模板——不管什么方向都送一封）；⑯ 姓名/英文名/称呼（中文：有姓名→「XX同学，你好」；英文：男 Mr./女 Ms./未知 Mx.）；⑰ 裸眼视力（左/右）；⑱ 奖状与奖项（挑战杯获奖/五大学科竞赛获奖等）；⑲ 英语成绩认证（CET-4/6仅限大一+雅思/托福/公共英语+考试日期+有效期至可选终身）；⑳ 男女招生提示（军校/警校/招飞/强基——性别不进评分与排序）；㉑ 纯模板模式——一键填充示例数据自动走完六步全流程，header区金色「模板演练中」徽章+「退出模板模式」按钮清空回空白，适合首次使用演示与培训场景。</p>
+</div></div>
+
+<div class="field"><div class="label">技术关键</div><div class="value">
+<p>① 规则引擎四态判定；② 赛历翻新算法；③ 年级交叉校验；④ 视力手术窗口算法；⑤ 分数省份匹配；⑥ 实时北京时间引擎（精确到秒+日期+星期）；⑦ 今日年龄与高考年龄（精确到天）；⑧ 留学汇率引擎——自动定时抓取中国外汇中心中间价（www.chinamoney.com.cn/chinese/bkccpr/，每60秒刷新，抓取时间精确到秒）+「立即抓取」手动按钮兜底+周末/节假日休市检测含下一个开市日+购汇/结汇方向选择+即期汇率/银行买入价/银行卖出价合并输入+偏离中间价超10%二次确认+5年趋势参考+5年均值参考价；⑨ 尾部超级高中生三种类型判定+劳动法风险提示；⑩ 考生身份校验；⑪ 政治面貌年龄限定引擎（14/18/19/20 周岁节点自动限定可选范围+入党年龄倒计时+团龄提示）；⑫ 多人组队 vs 单人填报双模式；⑬ 年级增长（8 月 16 日零点）；⑭ 纯本地架构；⑮ 纯模板模式引擎——一键填充示例数据+自动选路径+自动走完六步+header金色徽章+退出清空回空白。</p>
+</div></div>
+
+<div class="field"><div class="label">科学性先进性</div><div class="value">
+<p><strong>与现有技术相比：</strong>① 现有方案为静态信息页——信息分散、无交互校验、无防误触、无赛历保鲜、无年级互证、无视力手术窗口分析、无政治面貌年龄限定。② 本作品双作品合并——MathCheck 多人组队+生涯规划罗盘单人填报，覆盖数模赛事组队到高考升学全场景；国赛美赛双赛道反映报名通道结构性差异；政治面貌按年龄自动限定+入党倒计时为竞品所无。③ 纯模板模式为竞品所无——一键演示完整流程，降低首次使用门槛，适合培训场景。</p>
+</div></div>
+
+<div class="field"><div class="label">获奖及鉴定结果</div><div class="value"><p>课外学术科技活动成果，已完成核心功能开发与端到端测试。截至申报时未在外部评审活动中获奖——作品处于实验室阶段。</p></div></div>
+
+<div class="field"><div class="label">作品所处阶段</div><div class="value"><strong>A · 实验室阶段</strong>（已完成核心功能开发与端到端测试，可现场演示）</div></div>
+
+<div class="field"><div class="label">技术转让方式</div><div class="value">未提出专利申请（开源工具，纯本地零依赖，以产品分发与 B 端订阅为主要商业路径）</div></div>
+
+<div class="field"><div class="label">可展示形式</div><div class="value">☑ 现场演示（双击即用 HTML 交互式工具） ☑ 图片 ☑ 录像</div></div>
+
+<div class="field"><div class="label">使用说明</div><div class="value">
+<p><strong>MathCheck：</strong>多人组队——3 人队协作填写，advisor 管理多队。双赛道：国内赛道锁定 HiMCM/MidMCM 说明须学校集体报名；国际赛道纯字面规则零打扰个人可报。赛历自动翻新。</p>
+<p><strong>生涯规划罗盘：</strong>仅一人填报不能组队。六步向导：基本信息（姓名+英文名+称呼+性别+出生日期+政治面貌按年龄限定+考生身份三选+裸眼视力+OK镜/近视手术4档+实时北京时间+今日年龄+高考年龄+高考倒计时彩蛋+适用范围提示）→路径选择（九路径含海军/空军/民航招飞+纯模板模式一键演示）→分数与省份（大学打算：考研/保研·目标高校/保研·科研院所/中外合作申请/考公/选调/就业·普通/就业·科研制项目制/创业）→留学汇率（可选——非留学且非中外合作可跳过；多API抓取链+成功±10%/失败±25%）→个人画像（MBTI/霍兰德/强势科目/竞赛项目含挑战杯/互联网+双创赛/数学建模/Kaggle/留学类/大学组队比赛/竞选班干+奖状与奖项+英语成绩认证含考试日期+有效期至可选终身+就业方向多选含外企）→规划方案（按路径输出校验结果+身份政策提示+就业方向推荐+视力历史校验）。军警校视力手术窗口预警。空军招飞最严（C字表8方向·禁止OK镜·禁止近视手术史——仅从未使用合格）。尾部超级高中生三种类型+劳动法风险+第三种类型「你确定吗」风险提示。政治面貌按年龄限定+入党年龄倒计时+团龄满一年提示。推荐信（中英文模板——不管什么方向都送一封）。男女招生提示（军校/警校/招飞/强基——性别不进评分与排序）。<strong>纯模板模式：</strong>路径选择页顶部金色「纯模板模式」卡片——点击后一键填充示例数据（高三应届/620分/INTJ/CET-4 550等），自动走完六步直达规划方案页，header区显示金色「模板演练中」徽章+「退出模板模式」按钮清空全部回空白。适合首次使用演示与培训场景。</p>
+</div></div>
+
+<div class="field"><div class="label">适应范围及推广前景</div><div class="value">
+<p><strong>适应范围：</strong>MathCheck 面向国际数模赛事参赛学生（美赛全球 32,213 队/93,977 人，中国约 2.5 万支占 77%）。生涯规划罗盘面向在中国境内读完初中+高中的在读学生，覆盖九条升学路径（含海军/空军/民航招飞）。港澳台生与海外华人可参加国际路径但适用政策不同。</p>
+<p><strong>推广前景：</strong>① 高考备战学校——考前就知道强基计划/军警校视力手术窗口；② 国际学校/竞赛机构——MathCheck+生涯规划罗盘三引擎打包；③ 高校/科研院所——保研含高校研究所规划+高校数学协会分发国赛集体报名通道。</p>
+<p><strong>经济效益：</strong>近零边际成本。C 端免费建立口碑；C 端增值按四翻新节点与升学节点排期转化；B 端订阅目标 3-5 所付费学校/年。</p>
+</div></div>
+
+<div class="field"><div class="label">专利申报情况</div><div class="value">☑ 未提出专利申请</div></div>
+
+<section class="end_page">
+  <h1>挑战杯 B3 申报表</h1>
+  <p>MathCheck × 生涯规划罗盘 · 双作品 · B1 计算机 · 2026 年 12 月</p>
+</section>
+
+</body>
+</html>
